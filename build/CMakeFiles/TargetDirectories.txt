@@ -1,0 +1,3 @@
+/root/yazi2/LOGGER/build/CMakeFiles/rebuild_cache.dir
+/root/yazi2/LOGGER/build/CMakeFiles/logger.dir
+/root/yazi2/LOGGER/build/CMakeFiles/edit_cache.dir
